@@ -1,0 +1,149 @@
+/* Основні стилі сторінки */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+/* Шапка сайту */
+header {
+    background-color: #26364a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Вступний блок */
+.intro {
+    background-color: #dcebef;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.intro h2 {
+    font-size: 2rem;
+}
+
+/* Каталог товарів */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.container > h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* CSS Grid: три колонки на комп'ютері */
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.card img {
+    max-width: 100%;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.price {
+    font-weight: bold;
+    color: #176b55;
+}
+
+button {
+    background-color: #26364a;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Блок про магазин */
+.about {
+    background-color: #dcebef;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer {
+    background-color: #26364a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Для планшетів */
+@media (max-width: 900px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .intro h2 {
+        font-size: 1.7rem;
+    }
+}
+
+/* Для смартфонів */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .intro h2 {
+        font-size: 1.4rem;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
